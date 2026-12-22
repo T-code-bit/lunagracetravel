@@ -9,3 +9,4 @@ Live: https://lunagracetravel.vercel.app (Vercel project `lunagracetravel`, auto
 Notes: images ship as SVG wrappers embedding the optimized WebP/JPEG (text-only push path); the I-765 download redirects to the official USCIS PDF via `vercel.json`, so the form is always the latest edition.
 
 <!-- auto-deploy linked 2026-12-22 -->
+<!-- git link verified 2026-12-22: Vercel project linked to this repo, production branch main -->
