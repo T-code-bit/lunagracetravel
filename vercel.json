@@ -1,60 +1,93 @@
 {
- "cleanUrls": false,
- "headers": [
-  {
-   "source": "/(.*)",
-   "headers": [
+  "cleanUrls": false,
+  "headers": [
     {
-     "key": "X-Content-Type-Options",
-     "value": "nosniff"
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; media-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; frame-ancestors 'self'; upgrade-insecure-requests"
+        }
+      ]
     },
     {
-     "key": "Referrer-Policy",
-     "value": "strict-origin-when-cross-origin"
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
+      ]
     },
     {
-     "key": "X-Frame-Options",
-     "value": "SAMEORIGIN"
-    }
-   ]
-  },
-  {
-   "source": "/assets/(.*)",
-   "headers": [
-    {
-     "key": "Cache-Control",
-     "value": "public, max-age=604800, stale-while-revalidate=86400"
-    }
-   ]
-  },
-  {
-   "source": "/styles.css",
-   "headers": [
-    {
-     "key": "Cache-Control",
-     "value": "public, max-age=3600, stale-while-revalidate=86400"
-    }
-   ]
-  },
-  {
-   "source": "/downloads/(.*)",
-   "headers": [
-    {
-     "key": "Content-Type",
-     "value": "application/pdf"
+      "source": "/styles.css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
     },
     {
-     "key": "Content-Disposition",
-     "value": "attachment"
+      "source": "/downloads/(.*)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment"
+        }
+      ]
     }
-   ]
-  }
- ],
- "redirects": [
-  {
-   "source": "/downloads/USCIS-Form-I-765.pdf",
-   "destination": "https://www.uscis.gov/sites/default/files/document/forms/i-765.pdf",
-   "permanent": false
-  }
- ]
+  ],
+  "redirects": [
+    {
+      "source": "/downloads/USCIS-Form-I-765.pdf",
+      "destination": "https://www.uscis.gov/sites/default/files/document/forms/i-765.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html",
+      "permanent": false
+    },
+    {
+      "source": "/services",
+      "destination": "/services.html",
+      "permanent": false
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html",
+      "permanent": false
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html",
+      "permanent": false
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html",
+      "permanent": false
+    }
+  ]
 }
