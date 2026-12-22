@@ -1,5 +1,5 @@
 {
-  "cleanUrls": false,
+  "cleanUrls": true,
   "headers": [
     {
       "source": "/(.*)",
@@ -62,31 +62,6 @@
     {
       "source": "/downloads/USCIS-Form-I-765.pdf",
       "destination": "https://www.uscis.gov/sites/default/files/document/forms/i-765.pdf",
-      "permanent": false
-    },
-    {
-      "source": "/about",
-      "destination": "/about.html",
-      "permanent": false
-    },
-    {
-      "source": "/services",
-      "destination": "/services.html",
-      "permanent": false
-    },
-    {
-      "source": "/contact",
-      "destination": "/contact.html",
-      "permanent": false
-    },
-    {
-      "source": "/privacy",
-      "destination": "/privacy.html",
-      "permanent": false
-    },
-    {
-      "source": "/terms",
-      "destination": "/terms.html",
       "permanent": false
     }
   ]
