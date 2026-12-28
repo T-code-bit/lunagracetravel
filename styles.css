@@ -14,7 +14,7 @@ nav.links a{opacity:.88}nav.links a:hover,nav.links a.active{opacity:1;color:var
 .btn.ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);box-shadow:none}
 .btn.dark{background:var(--navy)}
 .menu-btn{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
-.hero{background:linear-gradient(100deg,rgba(7,24,46,.94) 30%,rgba(7,24,46,.55)),url("/assets/hero.webp") center/cover;color:#fff;padding:84px 0 76px;overflow:hidden;position:relative}
+.hero{background:linear-gradient(100deg,rgba(7,24,46,.94) 30%,rgba(7,24,46,.55)),url("/assets/hero.svg") center/cover;color:#fff;padding:84px 0 76px;overflow:hidden;position:relative}
 
 .eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.78rem;font-weight:800;color:var(--teal2)}
 h1{font-size:clamp(2.4rem,6vw,4.3rem);line-height:1.05;margin:.35em 0 .4em;max-width:14ch}
@@ -75,7 +75,7 @@ img{height:auto}
  header{background:#07182e;backdrop-filter:none;-webkit-backdrop-filter:none}
  .brand img{width:44px;height:44px}
  .menu-btn{min-width:44px;min-height:44px}
- .hero{background-image:linear-gradient(100deg,rgba(7,24,46,.94) 30%,rgba(7,24,46,.62)),url("/assets/hero-mobile.webp");padding:48px 0 44px}
+ .hero{background-image:linear-gradient(100deg,rgba(7,24,46,.94) 30%,rgba(7,24,46,.62)),url("/assets/hero-mobile.svg");padding:48px 0 44px}
  .btn{box-shadow:0 4px 14px rgba(14,155,181,.28);padding:12px 20px}
  .btn:hover{transform:none}
  .card,.step,details{box-shadow:none}
