@@ -128,3 +128,23 @@ img{height:auto}
  .menu-btn span{display:block;width:22px;height:3px;background:#fff!important;border-radius:3px;flex:0 0 auto}
  .menu-btn:focus-visible{outline:3px solid var(--teal2);outline-offset:2px}
 }
+
+/* Log In nav link: compact header on tablet/small laptop so links never wrap */
+@media(min-width:821px) and (max-width:1120px){
+ .nav{gap:14px}
+ .brand{white-space:nowrap}
+ .brand small{letter-spacing:.08em}
+ nav.links{gap:16px;font-size:.88rem}
+ nav.links a{white-space:nowrap}
+ .nav .btn{padding:11px 16px;white-space:nowrap}
+}
+@media(min-width:821px) and (max-width:980px){
+ .nav .btn{display:none}
+}
+@media(min-width:821px) and (max-width:920px){
+ .brand img{width:44px;height:44px}
+ nav.links{gap:12px;font-size:.84rem}
+}
+@media(max-width:360px){
+ .brand small{letter-spacing:.05em;font-size:.62rem;white-space:nowrap}
+}
