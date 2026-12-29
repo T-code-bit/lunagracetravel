@@ -10,7 +10,7 @@
     entries.forEach(function (e) {
       if (e.isIntersecting) { e.target.classList.add("premium-in"); io.unobserve(e.target); }
     });
-  }, { threshold: 0.08, rootMargin: "0px 0px -6% 0px" }) : null;
+  }, { threshold: 0, rootMargin: "0px 0px -8% 0px" }) : null;
 
   // Hero entrance stagger on the first section.
   var first = document.querySelector("main section");
