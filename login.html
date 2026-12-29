@@ -222,6 +222,11 @@ html.premium-anim .social button{transition:transform .2s ease,border-color .18s
           <p class="field-error" id="password-error"></p>
         </div>
 
+        <div class="field" id="age-field" hidden>
+          <label class="remember" for="age-confirm" style="align-items:flex-start"><input id="age-confirm" name="age-confirm" type="checkbox" style="margin-top:3px"><span>I confirm I am 13 or older and I agree to the <a href="/terms">Terms</a> and <a href="/privacy">Privacy Policy</a>. Under-13s cannot create an account, and nothing is saved until you confirm.</span></label>
+          <p class="field-error" id="age-error"></p>
+        </div>
+
         <div class="row" id="remember-row">
           <label class="remember" for="remember"><input id="remember" name="remember" type="checkbox">Remember me</label>
           <a class="forgot" href="#" id="forgot-link">Forgot password?</a>
@@ -270,6 +275,7 @@ html.premium-anim .social button{transition:transform .2s ease,border-color .18s
   function setMode(next){
     mode=next; hideNotice(); fieldError('email-error',''); fieldError('password-error','');
     $('name-field').hidden = mode!=='signup';
+    $('age-field').hidden = mode!=='signup';
     $('email-field').hidden = mode==='reset';
     $('password-field').hidden = mode==='forgot';
     $('remember-row').hidden = mode!=='login';
@@ -337,6 +343,8 @@ html.premium-anim .social button{transition:transform .2s ease,border-color .18s
       if(!pwVal){fieldError('password-error','Enter your password.');pw.focus();return;}
       if((mode==='signup'||mode==='reset')&&pwVal.length<6){fieldError('password-error','Use at least 6 characters.');pw.focus();return;}
     }
+    if(mode==='signup' && !$('age-confirm').checked){fieldError('age-error','Please confirm you are 13 or older and agree to the Terms and Privacy Policy.');$('age-confirm').focus();return;}
+    fieldError('age-error','');
     if(configured===false){previewNotice();return;}
     if(mode==='login'){
       busy(true,'Logging in…');
