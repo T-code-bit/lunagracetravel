@@ -33,6 +33,8 @@
   document.querySelectorAll("main section, footer").forEach(function (el) {
     if (el.tagName === "FOOTER") el.setAttribute("data-premium-reveal", "");
     if (el.classList.contains("premium-in")) return;
+    var r = el.getBoundingClientRect();
+    if (r.bottom < 0 || (r.top < window.innerHeight * 0.92 && r.bottom > 0)) { el.classList.add("premium-in"); return; }
     if (io) io.observe(el); else el.classList.add("premium-in");
   });
 
